@@ -6,6 +6,16 @@
 **Status: early development / pre-1.0.** The public API may evolve before a
 stable release.
 
+## Why Tcl?
+
+It all started with Eggdrop bots in the '90s. Things got a little out of hand.
+
+Thirty years later, I'm still using it to connect databases, automate industrial systems, build ERPs, run distributed workers, and integrate AI models.
+
+Some of that code has been running unchanged for seven years.
+
+At this point, switching languages would be the experimental choice.
+
 ## Current API
 
 ```tcl
